@@ -1,0 +1,34 @@
+{
+  "name": "drive-her",
+  "private": true,
+  "version": "0.1.0",
+  "description": "DriveHer — women-driver-first ride-hailing MVP (rider PWA, driver PWA, admin dashboard, API)",
+  "license": "UNLICENSED",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.7.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chizobaebuka/drive-her.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chizobaebuka/drive-her/issues"
+  },
+  "homepage": "https://github.com/chizobaebuka/drive-her#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "npm@11.8.0"
+}

@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# build outputs
+dist/
+build/
+.next/
+out/
+.turbo/
+
+# env
+.env
+.env*.local
+!.env.example
+
+# logs
+npm-debug.log*
+*.log
+
+# editor/os
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# testing
+coverage/
+
+# misc
+*.tsbuildinfo
+.qodo/
